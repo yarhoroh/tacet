@@ -33,5 +33,7 @@ footer p { margin: .3rem 0; }
 .doc { max-width: 46rem; margin: 0 auto; padding: 3rem 1.2rem; }
 .doc h1 { font-size: 2rem; margin: 0 0 .3rem; color: #fff; }
 .doc h2 { font-size: 1.2rem; margin: 2rem 0 .5rem; }
+.doc ul { padding-left: 1.2rem; }
+.doc li { margin: .3rem 0; }
 .doc .date { color: var(--dim); margin: 0 0 2rem; }
 @media (max-width: 700px) { .shots a, .shots a:nth-child(1), .shots a:nth-child(2) { grid-column: span 6; } html { font-size: 16px; } }
